@@ -25,27 +25,30 @@ The orchestrator polls the host for ready work packages, spawns AI agents in wor
 ## Requirements
 
 - Python 3.10+
-- [spec-kitty](https://github.com/Priivacy-ai/spec-kitty) installed and on PATH with `orchestrator-api` contract ≥ 1.3.0
+- [spec-kitty](https://github.com/open-kitty/spec-kitty) installed and on PATH with `orchestrator-api` contract ≥ 1.3.0
 - At least one supported AI agent CLI installed (see [Supported agents](#supported-agents))
 
 ---
 
 ## Installation
 
-Use `pipx` for an isolated command-line install:
+Releases are published as wheels on the
+[GitHub Releases page](https://github.com/open-kitty/spec-kitty-orchestrator/releases), not on PyPI
+(0.1.3 and earlier remain on PyPI). Install a release's wheel with `pipx` for an isolated command-line install:
 
 ```bash
-pipx install spec-kitty-orchestrator
+pipx install https://github.com/open-kitty/spec-kitty-orchestrator/releases/download/<tag>/<wheel>
 ```
 
 If you prefer `uv` tool management:
 
 ```bash
-uv tool install spec-kitty-orchestrator
+uv tool install https://github.com/open-kitty/spec-kitty-orchestrator/releases/download/<tag>/<wheel>
 ```
 
-Source lives at [`Priivacy-ai/spec-kitty-orchestrator`](https://github.com/Priivacy-ai/spec-kitty-orchestrator).
-Install from GitHub only when intentionally testing unreleased provider changes.
+Each release lists its `SHA256SUMS`. Source lives at
+[`open-kitty/spec-kitty-orchestrator`](https://github.com/open-kitty/spec-kitty-orchestrator).
+Install from the repository only when intentionally testing unreleased provider changes.
 
 ---
 
