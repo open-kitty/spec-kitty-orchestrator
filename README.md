@@ -1,5 +1,30 @@
 # spec-kitty-orchestrator
 
+> [!IMPORTANT]
+> **No longer maintained: kept as a historical record.**
+> The Orchestrator is not part of the maintained Open Kitty portfolio and
+> receives no fixes, releases or support. Issues and pull requests are no longer
+> reviewed. It is kept, read-only, for the orchestration practice it records:
+> driving a workflow host only through a versioned contract, worktree-isolated
+> implement/review loops, policy metadata on run-affecting calls, and
+> provider-local state kept apart from host state. Its licence is unchanged, and
+> its published releases stay available as they are.
+>
+> **It does not work with current Spec Kitty.** No release is qualified for
+> Spec Kitty 4.0.0: acceptance refuses its runs because it records one identity
+> for both implementer and reviewer. Spec Kitty Core is also withdrawing the
+> `orchestrator-api` the Orchestrator depends on
+> ([open-kitty/spec-kitty#8569](https://github.com/open-kitty/spec-kitty/issues/8569)).
+> There is no maintained successor and no replacement write interface; use
+> Spec Kitty's ordinary commands. How higher-level coordination is realised
+> remains an open question in
+> [Wayfinder](https://github.com/open-kitty/wayfinder/blob/main/docs/plans/open-decisions.md#how-higher-level-coordination-is-realised-and-the-orchestrator).
+>
+> **Credit.** The Orchestrator was built by Robert Douglass
+> ([@robertDouglass](https://github.com/robertDouglass)), Ray Johnson
+> ([@rayjohnson](https://github.com/rayjohnson)) and Jen Krieger
+> ([@mrry550](https://github.com/mrry550)). Thank you.
+
 External orchestrator for the [spec-kitty](https://github.com/Priivacy-ai/spec-kitty) workflow system.
 
 Coordinates multiple AI agents to autonomously implement and review work packages (WPs) in parallel. Integrates with spec-kitty **exclusively** via the versioned `orchestrator-api` CLI contract — no direct file access, no internal imports.
